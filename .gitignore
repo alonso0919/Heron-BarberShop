@@ -1,0 +1,19 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.cache
+
+# Dependencias generadas (si se agregan después)
+/vendor/
+/node_modules/
